@@ -1,0 +1,38 @@
+# Node
+node_modules/
+**/node_modules/
+
+# Build outputs
+/dist/
+**/dist/
+/build/
+**/build/
+/.cache/
+**/.cache/
+
+# Expo/React Native
+.expo/
+.expo-shared/
+ios/Pods/
+android/.gradle/
+android/app/build/
+
+# Env files
+.env
+**/.env
+*.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# macOS
+.DS_Store
+
+# Vite
+**/.vite/
+
+# TS build info
+**/*.tsbuildinfo
+
